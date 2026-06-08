@@ -27,12 +27,12 @@ A leading home improvement retailer needed to localize **large English product c
 │  ❌  WHAT GENERIC TRANSLATION GETS WRONG                            │
 ├─────────────────────────────────────────────────────────────────────┤
 │                                                                     │
-│  🐌  Latency      Unpredictable, no SLA, no caching control          │
-│  💸  Cost         Pay-per-character with zero reuse on repeat text    │
-│  🗣️  Nomenclature Ignores company/industry-specific product terms     │
-│  🙈  Observability Black box — no metrics, no hit rates, no insight   │
-│  ❓  Quality      No way to score or trust output at scale            │
-│                                                                       │
+│  🐌  Latency      Unpredictable, no SLA, no caching control         │
+│  💸  Cost         Pay-per-character with zero reuse on repeat text  │
+│  🗣️  Nomenclature Ignores company/industry-specific product terms   │
+│  🙈  Observability Black box — no metrics, no hit rates, no insight │
+│  ❓  Quality      No way to score or trust output at scale          │
+│                                                                     │
 └─────────────────────────────────────────────────────────────────────┘
 ```
 
