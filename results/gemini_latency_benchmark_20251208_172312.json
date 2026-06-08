@@ -1,0 +1,137 @@
+{
+  "timestamp": "2025-12-08T17:23:12.859206",
+  "models_tested": [
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-pro"
+  ],
+  "prompt_sizes": [
+    "tiny",
+    "short",
+    "medium",
+    "long"
+  ],
+  "runs_per_combination": 3,
+  "results": [
+    {
+      "model": "gemini-2.5-flash",
+      "prompt_size": "tiny",
+      "avg_latency_ms": 502.8076966603597,
+      "min_latency_ms": 476.26256942749023,
+      "max_latency_ms": 518.730878829956,
+      "std_dev_ms": 23.14105904169655,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "prompt_size": "short",
+      "avg_latency_ms": 5540.528774261475,
+      "min_latency_ms": 3950.2148628234863,
+      "max_latency_ms": 7548.989534378052,
+      "std_dev_ms": 1835.4644846606386,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "prompt_size": "medium",
+      "avg_latency_ms": 9478.51856549581,
+      "min_latency_ms": 9007.939577102661,
+      "max_latency_ms": 9974.30419921875,
+      "std_dev_ms": 483.6751771033731,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "prompt_size": "long",
+      "avg_latency_ms": 5433.513323465983,
+      "min_latency_ms": 4318.264961242676,
+      "max_latency_ms": 7452.039957046509,
+      "std_dev_ms": 1751.3052725641214,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "prompt_size": "tiny",
+      "avg_latency_ms": 742.3596382141113,
+      "min_latency_ms": 481.9073677062988,
+      "max_latency_ms": 1180.9682846069336,
+      "std_dev_ms": 382.06846518111087,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "prompt_size": "short",
+      "avg_latency_ms": 453.9958635965983,
+      "min_latency_ms": 337.7058506011963,
+      "max_latency_ms": 648.6878395080566,
+      "std_dev_ms": 169.6690902843964,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "prompt_size": "medium",
+      "avg_latency_ms": 4173.912922541301,
+      "min_latency_ms": 3669.9674129486084,
+      "max_latency_ms": 4474.6994972229,
+      "std_dev_ms": 439.15099509254054,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "prompt_size": "long",
+      "avg_latency_ms": 2676.985502243042,
+      "min_latency_ms": 1227.9722690582275,
+      "max_latency_ms": 4106.28604888916,
+      "std_dev_ms": 1439.2581409528616,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "prompt_size": "tiny",
+      "avg_latency_ms": 7351.03193918864,
+      "min_latency_ms": 6640.010356903076,
+      "max_latency_ms": 7858.96635055542,
+      "std_dev_ms": 634.3474819521941,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "prompt_size": "short",
+      "avg_latency_ms": 12486.825227737427,
+      "min_latency_ms": 12019.781112670898,
+      "max_latency_ms": 13235.332727432251,
+      "std_dev_ms": 654.8340703583198,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "prompt_size": "medium",
+      "avg_latency_ms": 28088.752110799152,
+      "min_latency_ms": 25027.751922607422,
+      "max_latency_ms": 32939.82005119324,
+      "std_dev_ms": 4248.936624139262,
+      "successful_runs": 3,
+      "total_runs": 3
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "prompt_size": "long",
+      "avg_latency_ms": 22124.920686086018,
+      "min_latency_ms": 20286.67712211609,
+      "max_latency_ms": 25521.647930145264,
+      "std_dev_ms": 2944.975955089949,
+      "successful_runs": 3,
+      "total_runs": 3
+    }
+  ]
+}
